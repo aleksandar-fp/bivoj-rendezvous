@@ -130,7 +130,7 @@ The capture cost is therefore asymptotically independent of $r_p$, reducing arri
 ## Repository Structure & Usage
 
 ```text
-bivoj-mission/
+bivoj-rendezvous/
 ├── Code/
 │   ├── functions/               # Orbital mechanics and propagation utilities
 │   ├── section1_project1.m      # Geocentric transfer: classical maneuver sequence
